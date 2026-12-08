@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Clem_UVVIS_FeO_Clr_Global_152ppd_Copernicus.tif",
+    "bytes": 943563,
+    "sha256": "782710e86e5eeef58e34ff178496e0d66acde4ca2711997d1ecb98cbd21c1091",
+    "bounds": [
+      -25.005599999999987,
+      4.9938,
+      -14.993399999999987,
+      15.006
+    ],
+    "shape": [
+      1517,
+      1517
+    ],
+    "dtype": "uint8"
+  },
+  {
+    "name": "Clem_UVVIS_FeO_Clr_Global_152ppd_Copernicus_V2.tif",
+    "bytes": 1336487,
+    "sha256": "c62d0ac14c73ea40f9c315606332fc1e7c7c0ad86f33a97bd9a336f77b593866",
+    "bounds": [
+      -26.002199999999988,
+      3.997200000000001,
+      -13.996799999999988,
+      16.0026
+    ],
+    "shape": [
+      1819,
+      1819
+    ],
+    "dtype": "uint8"
+  },
+  {
+    "name": "Clem_UVVIS_OpticalMaturity_Gray_Global_152ppd_Copernicus.tif",
+    "bytes": 1377833,
+    "sha256": "385ec0dcb44a970e211d416bf278459d73b8e218e8f62a4bac0500fe2887c179",
+    "bounds": [
+      -25.005599999999987,
+      4.993800000000071,
+      -14.993399999999987,
+      15.006000000000071
+    ],
+    "shape": [
+      1517,
+      1517
+    ],
+    "dtype": "uint8"
+  },
+  {
+    "name": "Clem_UVVIS_OpticalMaturity_Gray_Global_152ppd_Copernicus_V2.tif",
+    "bytes": 1998981,
+    "sha256": "6dee28390d77d3e5942336f4c832d0e7f6c7384f30ba0466d3a21d9a7d29710a",
+    "bounds": [
+      -26.002199999999988,
+      3.9972000000000723,
+      -13.996799999999988,
+      16.002600000000072
+    ],
+    "shape": [
+      1819,
+      1819
+    ],
+    "dtype": "uint8"
+  },
+  {
+    "name": "Clem_UVVIS_TiO2_Clr_Global_152ppd_Copernicus.tif",
+    "bytes": 1245209,
+    "sha256": "e917c290bc5377d3e1ce3707fba1cf686c44dd65583acb26d5871c729074b59d",
+    "bounds": [
+      -25.005599999999987,
+      4.998599999999998,
+      -14.993399999999987,
+      15.004199999999997
+    ],
+    "shape": [
+      1516,
+      1517
+    ],
+    "dtype": "uint8"
+  },
+  {
+    "name": "Clem_UVVIS_TiO2_Clr_Global_152ppd_Copernicus_V2.tif",
+    "bytes": 1825339,
+    "sha256": "b1ef54f09966892a35c461cce3db6c37f3d8e94e8c72b1cd41a93ae493666530",
+    "bounds": [
+      -26.002199999999988,
+      3.9953999999999983,
+      -13.996799999999988,
+      16.000799999999998
+    ],
+    "shape": [
+      1819,
+      1819
+    ],
+    "dtype": "uint8"
+  },
+  {
+    "name": "LRO_WAC_Mosaic_Global_303ppd_v02-subsetted(1).tif",
+    "bytes": 85568670,
+    "sha256": "413df3c984f9dd0113c80413b58d665091683e46d0c83a5bda913ccddfaa187e",
+    "bounds": [
+      -31.002550009999993,
+      -0.9992172600000018,
+      -1.0025543799999923,
+      30.00000874
+    ],
+    "shape": [
+      9400,
+      9097
+    ],
+    "dtype": "uint8"
+  },
+  {
+    "name": "SLDEM2015_512_00N_30N_315_360.JP2",
+    "bytes": 172957858,
+    "sha256": "631ecdf55f281b6fd8cc4c387d0c5042887cff8c59ec980e31384545b3c31ddb",
+    "bounds": [
+      315.0,
+      0.0,
+      360.0,
+      30.0
+    ],
+    "shape": [
+      15360,
+      23040
+    ],
+    "dtype": "int16"
+  },
+  {
+    "name": "SLDEM2015_512_00N_30N_315_360_JP2.LBL",
+    "bytes": 4944,
+    "sha256": "92a5cf8ae95e5d40e6d312247352cb595e7b41d6500582a9aa21a9f741b6c472"
+  }
+]

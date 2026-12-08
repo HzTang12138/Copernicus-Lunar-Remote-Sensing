@@ -1,0 +1,4 @@
+﻿material,FeO_min,FeO_max,TiO2_min,TiO2_max,S_min,S_max,source
+北部辐射纹,12,16,2.0,4.0,14.0,20.0,"Hawke et al. (2007), LPSC XXXVIII, abstract 1133, p.1"
+邻近雨海玄武岩,17,19,4.0,6.0,21.0,25.0,"Hawke et al. (2007), LPSC XXXVIII, abstract 1133, p.1"
+原始溅射物覆盖层,8,8,,,,,"Hawke et al. (2007), LPSC XXXVIII, abstract 1133, p.1"

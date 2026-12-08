@@ -1,0 +1,12 @@
+{
+  "floor_m": -3473.5,
+  "rim_median_m": 339.86474609375,
+  "depth_m": 3813.36474609375,
+  "nominal_D_km": 96.07,
+  "depth_to_nominal_D": 0.03969360618396742,
+  "crest_to_crest_median_km": 95.65,
+  "depth_to_crest_D": 0.03986790116146106,
+  "central_max_m": -2229.0,
+  "central_relief_m": 1244.5,
+  "rim_search_boundary_fraction": 0.025
+}

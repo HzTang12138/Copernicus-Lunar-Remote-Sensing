@@ -1,0 +1,152 @@
+[
+  {
+    "version": "V1",
+    "file": "Stage2/data/zone_counts.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage3/data/profile_EW.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage3/data/profile_NS.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage3/data/radial_statistics.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage3/data/zone_statistics.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage4/data/grain_density_sensitivity.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage4/data/parameter_grid.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage4/data/selected_scenarios.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5/integrated_zones.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5/model_checks.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5B/iso_loss.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5B/morphometry.json",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5B/rim_candidates.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5B/sector_profiles.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5B/sector_statistics.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5C/baseline.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5C/literature_composition.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5C/mixing.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V1",
+    "file": "Stage5C/scenarios.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage2/data/zone_counts.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage3/data/profile_EW.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage3/data/profile_NS.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage3/data/radial_statistics.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage3/data/zone_statistics.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage5B/iso_loss.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage5B/morphometry.json",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage5B/rim_candidates.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage5B/sector_profiles.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "Stage5B/sector_statistics.csv",
+    "status": "PASS"
+  },
+  {
+    "version": "V2",
+    "file": "comparison.csv",
+    "status": "PASS"
+  }
+]

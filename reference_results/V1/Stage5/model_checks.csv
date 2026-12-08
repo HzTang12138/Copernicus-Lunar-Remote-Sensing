@@ -1,0 +1,4 @@
+﻿quantity,contrast,ratio_after_before,percent_change
+epsilon_real,phi 0.35 to 0.55; S 20 to 20,0.667564933654514,-33.2435066345486
+loss_tangent,phi 0.35 to 0.55; S 20 to 20,0.6405602721285162,-35.94397278714838
+loss_tangent,phi 0.45 to 0.45; S 10 to 28,4.8305880203977285,383.05880203977284

@@ -1,0 +1,6 @@
+﻿layer,source,width,height,degree_per_pixel,source_bounds,source_dtype,grid_min,grid_max,interpretation
+WAC,LRO_WAC_Mosaic_Global_303ppd_v02-subsetted(1).tif,9097,9400,0.00329779,"BoundingBox(left=-31.002550009999993, bottom=-0.9992172600000018, right=-1.0025543799999923, top=30.00000874)",uint8,2.0,255.0,DN only; no physical calibration
+DEM,SLDEM2015_512_00N_30N_315_360.JP2,23040,15360,0.001953125,"BoundingBox(left=315.0, bottom=0.0, right=360.0, top=30.0)",int16,-3690.274169921875,1152.38720703125,m relative to 1737.4 km; DN x 0.5
+FeO_DN,Clem_UVVIS_FeO_Clr_Global_152ppd_Copernicus.tif,1517,1517,0.0066,"BoundingBox(left=-25.005599999999987, bottom=4.9938, right=-14.993399999999987, top=15.006)",uint8,1.0,122.0,DN only; no physical calibration
+TiO2_DN,Clem_UVVIS_TiO2_Clr_Global_152ppd_Copernicus.tif,1517,1516,0.0066,"BoundingBox(left=-25.005599999999987, bottom=4.998599999999998, right=-14.993399999999987, top=15.004199999999997)",uint8,0.0,190.0,DN only; no physical calibration
+OMAT_DN,Clem_UVVIS_OpticalMaturity_Gray_Global_152ppd_Copernicus.tif,1517,1517,0.0066,"BoundingBox(left=-25.005599999999987, bottom=4.993800000000071, right=-14.993399999999987, top=15.006000000000071)",uint8,3.0,196.0,DN only; no physical calibration
